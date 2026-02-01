@@ -1,0 +1,31 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+    --font-heading: "Poppins", "Prompt", sans-serif;
+    --font-sans: "Inter", "Prompt", sans-serif;
+
+    /* Custom Color Palette based on User Request */
+    --color-primary: var(--color-teal-600);
+    --color-primary-content: var(--color-white);
+    --color-secondary: var(--color-amber-400);
+    --color-secondary-content: var(--color-slate-900);
+}
+
+/* Base Layer Customization using @layer base (standard Tailwind v4) */
+@layer base {
+    body {
+        font-family: var(--font-sans);
+        @apply bg-gradient-to-br from-slate-50 to-teal-50 min-h-screen text-slate-800;
+        scroll-behavior: smooth;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        font-family: var(--font-heading);
+    }
+}
