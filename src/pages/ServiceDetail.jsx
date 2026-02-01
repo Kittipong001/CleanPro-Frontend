@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useParams, useNavigate } from 'react-router';
-import api from '../api';
+import api from '../services/api';
 import BookingForm from '../components/BookingForm'; // Reuse or Modal? User said "Booking Page/Modal". I'll put a button to open modal or redirect.
 // Request said "Book This Service" button opens the Booking Page/Modal.
 // And Step 4 says "BookingForm.jsx".

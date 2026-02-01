@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
 import { useNavigate, Link } from 'react-router';
-import api from '../api';
+import api from '../services/api';
 import Swal from 'sweetalert2';
 
 const Login = () => {

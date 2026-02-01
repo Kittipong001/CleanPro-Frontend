@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useNavigate, Link } from 'react-router';
-import api from '../api';
+import api from '../services/api';
 import Swal from 'sweetalert2';
 
 const Register = () => {

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import Swal from 'sweetalert2';
-import api from '../api';
+import api from '../services/api';
 import { useNavigate } from 'react-router';
 
 const BookingForm = ({ serviceId, serviceName }) => {

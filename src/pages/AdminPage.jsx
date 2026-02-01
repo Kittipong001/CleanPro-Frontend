@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import ReactQuill from 'react-quill-new';
 import 'react-quill-new/dist/quill.snow.css';
-import api from '../api';
+import api from '../services/api';
 import Swal from 'sweetalert2';
 
 const AdminPage = () => {

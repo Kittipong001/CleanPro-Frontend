@@ -1,6 +1,6 @@
 import { createContext, useState, useEffect, useContext } from 'react';
 import { useCookies } from 'react-cookie';
-import api from '../api'; // Adjust path if needed
+import api from '../services/api'; // Adjust path if needed
 
 const AuthContext = createContext();
 
